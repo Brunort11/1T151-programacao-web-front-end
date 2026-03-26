@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Entrar | TaskFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-card">
+        <h1>Bem-vindo de volta</h1>
+        <p class="subtitle">Gerencie suas tarefas com eficiência</p>
+        <div id="message"></div>
+        
+        <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" id="email" placeholder="exemplo@email.com">
+        </div>
+        <div class="form-group">
+            <label>Senha</label>
+            <input type="password" id="password" placeholder="••••••••">
+        </div>
+        
+        <button onclick="login()">Entrar</button>
+        <p class="subtitle" style="margin-top: 1.5rem;">
+            Não tem conta? <a href="register.html" style="color:var(--primary); font-weight:600;">Cadastre-se</a>
+        </p>
+    </div>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

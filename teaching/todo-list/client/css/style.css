@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background-color: #0f172a; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; }
+
+.card { background: #ffffff; padding: 40px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); width: 100%; max-width: 450px; }
+h1 { text-align: center; color: #0f172a; margin-top: 0; }
+label { font-weight: 600; font-size: 14px; margin-bottom: 5px; display: block; color: #475569; }
+
+input, textarea { width: 100%; padding: 14px; margin-bottom: 20px; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 16px; color: #000000 !important; background: #f8fafc !important; transition: 0.2s; }
+input:focus, textarea:focus { border-color: #6366f1; outline: none; background: #ffffff !important; }
+
+button { width: 100%; padding: 14px; background: #6366f1; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.2s; }
+button:hover { background: #4f46e5; transform: translateY(-2px); }
+
+.btn-danger { background: #ef4444; } .btn-danger:hover { background: #dc2626; }
+.btn-edit { background: #f59e0b; } .btn-edit:hover { background: #d97706; }
+
+.task-item { border: 1px solid #e2e8f0; padding: 20px; border-radius: 12px; margin-bottom: 15px; background: #f8fafc; }
+.task-item h3 { margin: 0 0 10px 0; color: #0f172a; font-size: 18px;}
+.task-item p { margin: 0 0 15px 0; color: #475569; white-space: pre-wrap; font-size: 15px; }
+.flex-btns { display: flex; gap: 10px; }
+.flex-btns button { padding: 10px; font-size: 14px; }
+.link { display: block; text-align: center; margin-top: 20px; color: #6366f1; text-decoration: none; font-weight: 600; }

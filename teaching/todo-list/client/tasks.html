@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Minhas Tarefas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="card" style="max-width: 600px; margin: 50px auto;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 20px;">
+            <h1 style="margin:0;">📋 Suas Tarefas</h1>
+            <button onclick="window.location.href='login.html'" style="background:#666; width:auto; padding:8px 15px;">Sair</button>
+        </div>
+
+        <form onsubmit="saveTask(event)">
+            <label>Título</label>
+            <input type="text" id="taskTitle" placeholder="O que precisa ser feito?" required>
+            <label>Descrição</label>
+            <textarea id="taskDesc" rows="3" placeholder="Mais detalhes..."></textarea>
+            <button type="submit" style="background:#6366f1;">+ Adicionar Tarefa</button>
+        </form>
+
+        <div id="tasksList" style="margin-top: 30px;"></div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
